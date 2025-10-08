@@ -12,12 +12,12 @@ spec:
       maxUnavailable: 1
   selector:
     matchLabels:
-      app: myapp
+      app: codetonic
   template:
     metadata:
       labels:
-        app: myapp
+        app: codetonic
     spec:
       containers:
       - name: mycontainer
-        image: myimage:v1
+        image: vijaykankane/codetonic:v1
